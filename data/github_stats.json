@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-01T16:18:18.387211+00:00",
+  "generated_at": "2026-12-02T21:46:06.572307+00:00",
   "username": "Mohammadsdq",
   "period": {
-    "from": "2025-12-02",
-    "to": "2026-12-01"
+    "from": "2025-12-03",
+    "to": "2026-12-02"
   },
   "public_repository_count": 20,
   "scanned_repository_count": 20,
-  "followers": 84,
+  "followers": 85,
   "following": 85,
-  "total_contributions": 160,
+  "total_contributions": 171,
   "repositories": [
     {
       "name": "InstagramBot",
@@ -233,16 +233,10 @@
     }
   ],
   "contribution_calendar": {
-    "totalContributions": 160,
+    "totalContributions": 171,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-02",
-            "contributionCount": 0,
-            "color": "#ebedf0",
-            "weekday": 2
-          },
           {
             "date": "2025-12-03",
             "contributionCount": 0,
@@ -2631,9 +2625,15 @@
           },
           {
             "date": "2026-12-01",
-            "contributionCount": 6,
-            "color": "#40c463",
+            "contributionCount": 7,
+            "color": "#30a14e",
             "weekday": 2
+          },
+          {
+            "date": "2026-12-02",
+            "contributionCount": 10,
+            "color": "#216e39",
+            "weekday": 3
           }
         ]
       }

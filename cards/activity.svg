@@ -97,23 +97,9 @@ aria-label="GitHub contribution calendar">
     </text>
 
     <text x="28" y="61" class="small">
-        160 contributions in the last year
+        171 contributions in the last year
     </text>
     
-            <rect
-                x="30"
-                y="112"
-                width="11"
-                height="11"
-                rx="2.5"
-                fill="#ebedf0"
-            >
-                <title>
-                    2025-12-02:
-                    0 contributions
-                </title>
-            </rect>
-            
             <rect
                 x="30"
                 y="127"
@@ -5202,11 +5188,25 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#30a14e"
             >
                 <title>
                     2026-12-01:
-                    6 contributions
+                    7 contributions
+                </title>
+            </rect>
+            
+            <rect
+                x="810"
+                y="127"
+                width="11"
+                height="11"
+                rx="2.5"
+                fill="#216e39"
+            >
+                <title>
+                    2026-12-02:
+                    10 contributions
                 </title>
             </rect>
             <text x="30" y="207" class="small">Less</text>
