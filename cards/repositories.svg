@@ -219,7 +219,7 @@ aria-label="Featured public repositories">
             >CSS</text>
         </a>
         
-        <a href="https://github.com/Mohammadsdq/NavBar">
+        <a href="https://github.com/Mohammadsdq/git-wrapped">
             <rect
                 x="26"
                 y="248"
@@ -236,14 +236,14 @@ aria-label="Featured public repositories">
                 font-size="16"
                 font-weight="700"
                 fill="#60A5FA"
-            >NavBar</text>
+            >git-wrapped</text>
 
             <text
                 x="44"
                 y="289"
                 font-size="12"
                 fill="#9AAAC0"
-            >Basic navbar</text>
+            >🎁 Your year in git: a Spotify-Wrapped-style summary of your commits, as a terminal ...</text>
 
             <text
                 x="810"
@@ -257,10 +257,10 @@ aria-label="Featured public repositories">
                 y="289"
                 font-size="11"
                 fill="#9AAAC0"
-            >CSS</text>
+            >Python</text>
         </a>
         
-        <a href="https://github.com/Mohammadsdq/login-form">
+        <a href="https://github.com/Mohammadsdq/NavBar">
             <rect
                 x="26"
                 y="313"
@@ -277,14 +277,14 @@ aria-label="Featured public repositories">
                 font-size="16"
                 font-weight="700"
                 fill="#60A5FA"
-            >login-form</text>
+            >NavBar</text>
 
             <text
                 x="44"
                 y="354"
                 font-size="12"
                 fill="#9AAAC0"
-            >login</text>
+            >Basic navbar</text>
 
             <text
                 x="810"
@@ -301,7 +301,7 @@ aria-label="Featured public repositories">
             >CSS</text>
         </a>
         
-        <a href="https://github.com/Mohammadsdq/LoginForm">
+        <a href="https://github.com/Mohammadsdq/login-form">
             <rect
                 x="26"
                 y="378"
@@ -318,14 +318,14 @@ aria-label="Featured public repositories">
                 font-size="16"
                 font-weight="700"
                 fill="#60A5FA"
-            >LoginForm</text>
+            >login-form</text>
 
             <text
                 x="44"
                 y="419"
                 font-size="12"
                 fill="#9AAAC0"
-            >Neomorphism Login form</text>
+            >login</text>
 
             <text
                 x="810"
