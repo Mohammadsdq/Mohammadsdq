@@ -97,23 +97,9 @@ aria-label="GitHub contribution calendar">
     </text>
 
     <text x="28" y="61" class="small">
-        261 contributions in the last year
+        288 contributions in the last year
     </text>
     
-            <rect
-                x="30"
-                y="142"
-                width="11"
-                height="11"
-                rx="2.5"
-                fill="#ebedf0"
-            >
-                <title>
-                    2025-12-25:
-                    0 contributions
-                </title>
-            </rect>
-            
             <rect
                 x="30"
                 y="157"
@@ -4348,7 +4334,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-10-24:
@@ -4642,7 +4628,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-11-14:
@@ -4656,7 +4642,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-11-15:
@@ -4684,7 +4670,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#30a14e"
+                fill="#40c463"
             >
                 <title>
                     2026-11-17:
@@ -4698,7 +4684,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-11-18:
@@ -4726,7 +4712,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#30a14e"
+                fill="#40c463"
             >
                 <title>
                     2026-11-20:
@@ -4796,7 +4782,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-11-25:
@@ -4810,7 +4796,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-11-26:
@@ -4866,7 +4852,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-11-30:
@@ -4880,7 +4866,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#30a14e"
+                fill="#40c463"
             >
                 <title>
                     2026-12-01:
@@ -4894,7 +4880,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-12-02:
@@ -4950,7 +4936,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-12-06:
@@ -4964,7 +4950,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#30a14e"
+                fill="#40c463"
             >
                 <title>
                     2026-12-07:
@@ -5062,7 +5048,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-12-14:
@@ -5146,7 +5132,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#30a14e"
+                fill="#40c463"
             >
                 <title>
                     2026-12-20:
@@ -5160,7 +5146,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#40c463"
+                fill="#9be9a8"
             >
                 <title>
                     2026-12-21:
@@ -5188,7 +5174,7 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#216e39"
+                fill="#30a14e"
             >
                 <title>
                     2026-12-23:
@@ -5202,11 +5188,25 @@ aria-label="GitHub contribution calendar">
                 width="11"
                 height="11"
                 rx="2.5"
-                fill="#ebedf0"
+                fill="#216e39"
             >
                 <title>
                     2026-12-24:
-                    0 contributions
+                    16 contributions
+                </title>
+            </rect>
+            
+            <rect
+                x="810"
+                y="157"
+                width="11"
+                height="11"
+                rx="2.5"
+                fill="#30a14e"
+            >
+                <title>
+                    2026-12-25:
+                    11 contributions
                 </title>
             </rect>
             <text x="30" y="207" class="small">Less</text>
